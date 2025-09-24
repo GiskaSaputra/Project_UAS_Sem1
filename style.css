@@ -1,0 +1,215 @@
+body {
+  background: url(background.gif);
+  background-size: cover;
+  height: 100vh;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: helvetica;
+  font-style: inherit;
+}
+
+body > div {
+  background-color: #6fbd723b;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  padding: 25px 30px;
+  max-width: 600px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Heading */
+h2 {
+  font-size: 26px;
+  color: #ffffff;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+/* Menu daftar */
+ul {
+  margin: 20px 0;
+  padding: 0;
+}
+
+ul li {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: block;
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1900ff3c 0%, #00ccff30 100%);
+  color: BLACK;
+  font-family: cursive;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+ul li a,
+input {
+  display: block;
+  padding: 12px;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+ul > li > a {
+  text-decoration: none;
+}
+
+ul li a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Tombol logout */
+a[href="logout.php"] {
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+a[href="logout.php"]:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Tombol kembali */
+a[href="buat-data.html"] {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #00ff08 0%, #009dff 100%);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+a[href="buat-data.html"]:hover {
+  text-decoration: none;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(135deg, #1900ff3c 0%, #00ccff30 100%);
+}
+
+table {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Header Tabel */
+table th {
+  background: #1900ff50;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px;
+  text-transform: uppercase;
+}
+
+/* Baris dan Kolom */
+table td {
+  padding: 12px;
+  color: black;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Baris Bergantian */
+table tr:nth-child(even) {
+  background: #fdf5f8;
+}
+
+table tr:nth-child(odd) {
+  background: #fff;
+}
+
+/* Hover Baris */
+table tr:hover {
+  background: rgba(255, 117, 140, 0.1);
+  cursor: pointer;
+}
+
+/* Tautan */
+a {
+  display: inline-block;
+  margin: 10px 5px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #00ff08 0%, #009dff 100%);
+  color: black;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  background: rgba(255, 255, 255, 0.6);
+  color: #000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transform: translateY(-3px);
+}
+
+.tombol {
+  font-family: helvetica;
+  font-style: inherit;
+  display: inline-block;
+  margin: 10px 5px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #00ff08 0%, #009dff 100%);
+  color: rgb(255, 255, 255);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  justify-content: center;
+  align-items: center;
+}

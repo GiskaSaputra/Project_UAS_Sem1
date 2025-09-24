@@ -1,0 +1,1 @@
+{"3":{"ID":"1","Nama":"biji","Harga":"10000","Stok":"34"},"4":{"ID":"2","Nama":"JERUK","Harga":"23000","Stok":"3"},"5":{"ID":"3","Nama":"KURMA","Harga":"4000","Stok":"56"}}
